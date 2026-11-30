@@ -59,7 +59,7 @@
     "name": "Arcs",
     "prezzi": {
       "DungeonDice": {
-        "price": 64.99,
+        "price": 38.99,
         "url": "https://www.dungeondice.it/22972-arcs.html"
       },
       "DragonStore": {
@@ -100,7 +100,12 @@
   },
   {
     "name": "Horrified",
-    "prezzi": {}
+    "prezzi": {
+      "LaFeltrinelli": {
+        "price": 38.9,
+        "url": "https://www.lafeltrinelli.it/ravensburger-horrified-versione-italiana-gioco-giocattolo-ravensburger/e/4005556226818"
+      }
+    }
   },
   {
     "name": "Great Western Trail - Nuova Zelanda",
@@ -117,10 +122,6 @@
       "DungeonDice": {
         "price": 39.99,
         "url": "https://www.dungeondice.it/30452-aeon-s-end-seconda-edizione.html"
-      },
-      "Player1": {
-        "price": 33.9,
-        "url": "https://player1.it/prodotto/aeons-end-seconda-edizione/"
       },
       "LaFeltrinelli": {
         "price": 49.9,
@@ -203,6 +204,10 @@
         "price": 49.9,
         "url": "https://player1.it/prodotto/heat/"
       },
+      "UPlay": {
+        "price": 67.45,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-heat--pedal-to-the-metal.html"
+      },
       "LaFeltrinelli": {
         "price": 61.74,
         "url": "https://www.lafeltrinelli.it/heat-base-ita-gioco-da-giocattolo-asmodee/e/0824968091616"
@@ -223,6 +228,10 @@
       "Player1": {
         "price": 23.9,
         "url": "https://player1.it/prodotto/forest-shuffle/"
+      },
+      "UPlay": {
+        "price": 31.47,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-forest-shuffle--edizione-italiana-.html"
       },
       "LaFeltrinelli": {
         "price": 28.49,
@@ -248,6 +257,10 @@
       "Player1": {
         "price": 44.9,
         "url": "https://player1.it/prodotto/agricola/"
+      },
+      "UPlay": {
+        "price": 62.95,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-agricola--edizione-asmodee-.html"
       },
       "LaFeltrinelli": {
         "price": 57.41,
@@ -422,6 +435,10 @@
         "price": 24.9,
         "url": "https://player1.it/prodotto/studiosi-a-sud-del-tigri/"
       },
+      "UPlay": {
+        "price": 49.15,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-studiosi-a-sud-del-tigri.html"
+      },
       "LaFeltrinelli": {
         "price": 39.96,
         "url": "https://www.lafeltrinelli.it/studiosi-sud-del-tigri-gioco-giocattolo-ghenos-games/e/8055713770162"
@@ -447,6 +464,10 @@
         "price": 37.9,
         "url": "https://player1.it/prodotto/kutna-hora-la-citta-dellargento/"
       },
+      "UPlay": {
+        "price": 38.84,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-kutn--hora--la-citt--dell-argento.html"
+      },
       "LaFeltrinelli": {
         "price": 35.99,
         "url": "https://www.lafeltrinelli.it/kutna-hora-citta-d-argento-giocattolo-cranio-creations/e/8034055585450"
@@ -468,7 +489,12 @@
   },
   {
     "name": "Village Big Box",
-    "prezzi": {}
+    "prezzi": {
+      "UPlay": {
+        "price": 74.23,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-village--big-box.html"
+      }
+    }
   },
   {
     "name": "Apiary",
@@ -476,6 +502,10 @@
       "Player1": {
         "price": 54.9,
         "url": "https://player1.it/prodotto/apiary/"
+      },
+      "UPlay": {
+        "price": 79.59,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-apiary--edizione-italiana-.html"
       },
       "LaFeltrinelli": {
         "price": 65.91,
@@ -517,7 +547,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 41.9,
+        "price": 43.9,
         "url": "https://player1.it/prodotto/le-havre/"
       }
     }
@@ -568,10 +598,6 @@
       "DungeonDice": {
         "price": 39.99,
         "url": "https://www.dungeondice.it/25072-cascadia.html"
-      },
-      "LaFeltrinelli": {
-        "price": 52.81,
-        "url": "https://www.lafeltrinelli.it/cascadia-gioco-da-tavolo-giocattolo-little-rocket-games/e/0806891590596"
       },
       "DragonStore": {
         "price": 31.99,
@@ -664,6 +690,10 @@
         "price": 25.9,
         "url": "https://player1.it/prodotto/the-white-castle/"
       },
+      "UPlay": {
+        "price": 31.2,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-the-white-castle.html"
+      },
       "LaFeltrinelli": {
         "price": 30.4,
         "url": "https://www.lafeltrinelli.it/white-castle-gioco-da-tavolo-giocattolo-devir/e/8436607940593"
@@ -736,6 +766,10 @@
         "price": 10.19,
         "url": "https://www.dungeondice.it/22687-the-crew.html"
       },
+      "UPlay": {
+        "price": 19.45,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-the-crew.html"
+      },
       "LaFeltrinelli": {
         "price": 16.06,
         "url": "https://www.lafeltrinelli.it/crew-gioco-da-tavolo-giocattolo-giochi-uniti/e/8058773206770"
@@ -744,7 +778,12 @@
   },
   {
     "name": "Ciarlatani di Quedlinburgo",
-    "prezzi": {}
+    "prezzi": {
+      "UPlay": {
+        "price": 42.73,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-ciarlatani-di-quedlinburgo.html"
+      }
+    }
   },
   {
     "name": "L'Oracolo di Delphi",
@@ -753,6 +792,10 @@
   {
     "name": "Splendor",
     "prezzi": {
+      "UPlay": {
+        "price": 33.73,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-splendor.html"
+      },
       "LaFeltrinelli": {
         "price": 35.99,
         "url": "https://www.lafeltrinelli.it/splendor-base-ita-gioco-da-giocattolo-asmodee/e/3558380028383"
@@ -778,7 +821,12 @@
   },
   {
     "name": "Hallertau",
-    "prezzi": {}
+    "prezzi": {
+      "UPlay": {
+        "price": 79.99,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-hallertau--edizione-italiana-.html"
+      }
+    }
   },
   {
     "name": "Catan - Big Box",
@@ -840,11 +888,11 @@
     "name": "Dune Imperium - Insurrezione",
     "prezzi": {
       "DungeonDice": {
-        "price": 59.99,
+        "price": 41.99,
         "url": "https://www.dungeondice.it/20855-dune-imperium-insurrezione.html"
       },
       "LaFeltrinelli": {
-        "price": 56.99,
+        "price": 74.81,
         "url": "https://www.lafeltrinelli.it/asmodee-dune-imperium-insurrezione-gioco-giocattolo-asmodee/e/3558380116011"
       }
     }
@@ -863,6 +911,10 @@
       "LaFeltrinelli": {
         "price": 47.49,
         "url": "https://www.lafeltrinelli.it/dune-imperium-base-ita-gioco-giocattolo-asmodee/e/3558380059677"
+      },
+      "UPlay": {
+        "price": 51.47,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-dune--imperium--edizione-italiana-.html"
       },
       "DragonStore": {
         "price": 39.92,
@@ -915,6 +967,10 @@
         "price": 66.9,
         "url": "https://player1.it/prodotto/spirit-island/"
       },
+      "UPlay": {
+        "price": 78.39,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-spirit-island--edizione-italiana-.html"
+      },
       "LaFeltrinelli": {
         "price": 70.31,
         "url": "https://www.lafeltrinelli.it/spirit-island-gioco-da-tavolo-giocattolo-ghenos-games/e/8033609531158"
@@ -935,6 +991,10 @@
       "Player1": {
         "price": 64.9,
         "url": "https://player1.it/prodotto/scythe/"
+      },
+      "UPlay": {
+        "price": 87.95,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-scythe.html"
       },
       "DragonStore": {
         "price": 71.99,
@@ -979,6 +1039,10 @@
         "price": 37.9,
         "url": "https://player1.it/prodotto/ratti-di-wistar/"
       },
+      "UPlay": {
+        "price": 54.71,
+        "url": "https://www.uplay.it/it/gioco-da-tavolo-i-ratti-di-wistar--edizione-italiana-.html"
+      },
       "LaFeltrinelli": {
         "price": 44.99,
         "url": "https://www.lafeltrinelli.it/ratti-di-wistar-gioco-da-giocattolo-cranio-creations/e/8034055585375"
@@ -993,7 +1057,7 @@
     "name": "Crack List",
     "prezzi": {
       "DungeonDice": {
-        "price": 22.99,
+        "price": 13.79,
         "url": "https://www.dungeondice.it/32612-crack-list.html"
       },
       "LaFeltrinelli": {
