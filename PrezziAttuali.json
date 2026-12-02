@@ -46,7 +46,7 @@
     "name": "SETI - Ricerca di Intelligenza Extraterrestre",
     "prezzi": {
       "DungeonDice": {
-        "price": 69.99,
+        "price": 79.99,
         "url": "https://www.dungeondice.it/22226-seti-ricerca-di-intelligenza-extraterrestre.html"
       },
       "LaFeltrinelli": {
@@ -547,7 +547,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 43.9,
+        "price": 45.9,
         "url": "https://player1.it/prodotto/le-havre/"
       }
     }
@@ -668,10 +668,6 @@
       "DungeonDice": {
         "price": 39.99,
         "url": "https://www.dungeondice.it/23086-calico.html"
-      },
-      "Player1": {
-        "price": 33.9,
-        "url": "https://player1.it/prodotto/calico/"
       },
       "LaFeltrinelli": {
         "price": 52.81,
