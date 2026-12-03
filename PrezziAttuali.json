@@ -348,7 +348,7 @@
         "url": "https://player1.it/prodotto/viticulture-essential-edition/"
       },
       "LaFeltrinelli": {
-        "price": 64.9,
+        "price": 61.66,
         "url": "https://www.lafeltrinelli.it/viticolture-essential-edition-gioco-da-giocattolo-ghenos-games/e/8033609530724"
       },
       "DragonStore": {
@@ -415,7 +415,7 @@
         "url": "https://www.dungeondice.it/6052-seasons.html"
       },
       "Player1": {
-        "price": 30.9,
+        "price": 36.9,
         "url": "https://player1.it/prodotto/seasons/"
       },
       "LaFeltrinelli": {
@@ -482,7 +482,7 @@
     "name": "Hegemony - Versione Estesa",
     "prezzi": {
       "LaFeltrinelli": {
-        "price": 98.92,
+        "price": 105.51,
         "url": "https://www.lafeltrinelli.it/hegemony-versione-estesa-gioco-da-giocattolo-ghenos-games/e/8033609532827"
       }
     }
@@ -547,7 +547,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 45.9,
+        "price": 43.9,
         "url": "https://player1.it/prodotto/le-havre/"
       }
     }
@@ -556,7 +556,7 @@
     "name": "Dune",
     "prezzi": {
       "LaFeltrinelli": {
-        "price": 60.0,
+        "price": 57.0,
         "url": "https://www.lafeltrinelli.it/dune-base-ita-gioco-da-giocattolo-gf9/e/9781945625732"
       }
     }
@@ -639,7 +639,7 @@
     "name": "Terra Nova",
     "prezzi": {
       "Player1": {
-        "price": 29.9,
+        "price": 39.9,
         "url": "https://player1.it/prodotto/terra-nova/"
       }
     }
@@ -668,6 +668,10 @@
       "DungeonDice": {
         "price": 39.99,
         "url": "https://www.dungeondice.it/23086-calico.html"
+      },
+      "Player1": {
+        "price": 33.9,
+        "url": "https://player1.it/prodotto/calico/"
       },
       "LaFeltrinelli": {
         "price": 52.81,
@@ -718,10 +722,6 @@
       "DungeonDice": {
         "price": 29.99,
         "url": "https://www.dungeondice.it/32414-mlem-agenzia-spaziale.html"
-      },
-      "LaFeltrinelli": {
-        "price": 29.99,
-        "url": "https://www.lafeltrinelli.it/mlem-base-gioco-da-tavolo-giocattolo-asmodee/e/5902650618862"
       },
       "DragonStore": {
         "price": 29.99,
@@ -905,7 +905,7 @@
         "url": "https://www.dungeondice.it/23931-dune-imperium.html"
       },
       "Player1": {
-        "price": 33.9,
+        "price": 38.9,
         "url": "https://player1.it/prodotto/dune-imperium/"
       },
       "LaFeltrinelli": {
@@ -936,20 +936,12 @@
       "DungeonDice": {
         "price": 78.99,
         "url": "https://www.dungeondice.it/12981-barrage.html"
-      },
-      "Player1": {
-        "price": 50.9,
-        "url": "https://player1.it/prodotto/barrage/"
       }
     }
   },
   {
     "name": "Nucleum",
     "prezzi": {
-      "Player1": {
-        "price": 42.9,
-        "url": "https://player1.it/prodotto/nucleum/"
-      },
       "DragonStore": {
         "price": 59.99,
         "url": "https://www.dragonstore.it/gestionali-nucleum-italiano.1.1.385.gp.32562.uw"
@@ -985,7 +977,7 @@
     "name": "Scythe",
     "prezzi": {
       "Player1": {
-        "price": 64.9,
+        "price": 75.9,
         "url": "https://player1.it/prodotto/scythe/"
       },
       "UPlay": {
@@ -1061,6 +1053,10 @@
   {
     "name": "Le Rovine Perdute di Arnak",
     "prezzi": {
+      "DungeonDice": {
+        "price": 59.99,
+        "url": "https://www.dungeondice.it/23537-le-rovine-perdute-di-arnak.html"
+      },
       "Player1": {
         "price": 45.9,
         "url": "https://player1.it/prodotto/le-rovine-perdute-di-arnak/"
