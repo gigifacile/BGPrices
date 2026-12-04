@@ -81,7 +81,7 @@
     "name": "Harmonies",
     "prezzi": {
       "DungeonDice": {
-        "price": 34.99,
+        "price": 24.49,
         "url": "https://www.dungeondice.it/27178-harmonies.html"
       },
       "Player1": {
@@ -122,6 +122,10 @@
       "DungeonDice": {
         "price": 49.99,
         "url": "https://www.dungeondice.it/30452-aeon-s-end-seconda-edizione.html"
+      },
+      "Player1": {
+        "price": 41.9,
+        "url": "https://player1.it/prodotto/aeons-end-seconda-edizione/"
       },
       "LaFeltrinelli": {
         "price": 49.9,
@@ -226,7 +230,7 @@
     "name": "Forest Shuffle",
     "prezzi": {
       "DungeonDice": {
-        "price": 29.99,
+        "price": 20.99,
         "url": "https://www.dungeondice.it/31284-forest-shuffle.html"
       },
       "Player1": {
@@ -394,7 +398,7 @@
     "name": "Azul",
     "prezzi": {
       "DungeonDice": {
-        "price": 44.99,
+        "price": 31.49,
         "url": "https://www.dungeondice.it/10719-azul.html"
       },
       "Player1": {
@@ -485,6 +489,10 @@
   {
     "name": "Hegemony - Versione Estesa",
     "prezzi": {
+      "Player1": {
+        "price": 93.9,
+        "url": "https://player1.it/prodotto/hegemony-versione-estesa/"
+      },
       "LaFeltrinelli": {
         "price": 119.9,
         "url": "https://www.lafeltrinelli.it/hegemony-versione-estesa-gioco-da-giocattolo-ghenos-games/e/8033609532827"
@@ -608,7 +616,7 @@
     "name": "Cascadia",
     "prezzi": {
       "DungeonDice": {
-        "price": 39.99,
+        "price": 27.99,
         "url": "https://www.dungeondice.it/25072-cascadia.html"
       },
       "LaFeltrinelli": {
@@ -678,7 +686,7 @@
     "name": "Calico",
     "prezzi": {
       "DungeonDice": {
-        "price": 39.99,
+        "price": 27.99,
         "url": "https://www.dungeondice.it/23086-calico.html"
       },
       "Player1": {
@@ -732,7 +740,7 @@
     "name": "MLEM - Agenzia Spaziale",
     "prezzi": {
       "DungeonDice": {
-        "price": 29.99,
+        "price": 20.99,
         "url": "https://www.dungeondice.it/32414-mlem-agenzia-spaziale.html"
       },
       "LaFeltrinelli": {
@@ -787,7 +795,7 @@
         "url": "https://www.uplay.it/it/gioco-da-tavolo-the-crew.html"
       },
       "LaFeltrinelli": {
-        "price": 16.9,
+        "price": 16.06,
         "url": "https://www.lafeltrinelli.it/crew-gioco-da-tavolo-giocattolo-giochi-uniti/e/8058773206770"
       }
     }
@@ -988,7 +996,7 @@
         "url": "https://www.uplay.it/it/gioco-da-tavolo-spirit-island--edizione-italiana-.html"
       },
       "LaFeltrinelli": {
-        "price": 70.31,
+        "price": 79.9,
         "url": "https://www.lafeltrinelli.it/spirit-island-gioco-da-tavolo-giocattolo-ghenos-games/e/8033609531158"
       },
       "DragonStore": {
