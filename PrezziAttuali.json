@@ -563,7 +563,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 45.9,
+        "price": 41.9,
         "url": "https://player1.it/prodotto/le-havre/"
       }
     }
@@ -635,12 +635,7 @@
   },
   {
     "name": "Starship Captains",
-    "prezzi": {
-      "LaFeltrinelli": {
-        "price": 59.99,
-        "url": "https://www.lafeltrinelli.it/starship-captains-gioco-da-tavola-giocattolo-cranio-creations/e/8034055584170"
-      }
-    }
+    "prezzi": {}
   },
   {
     "name": "Golem",
@@ -901,12 +896,7 @@
   },
   {
     "name": "Thunder Road - Vendetta",
-    "prezzi": {
-      "LaFeltrinelli": {
-        "price": 71.72,
-        "url": "https://www.lafeltrinelli.it/thunder-road-vendetta-gioco-da-giocattolo-dv-giochi/e/8058697272240"
-      }
-    }
+    "prezzi": {}
   },
   {
     "name": "Dune Imperium - Insurrezione",
