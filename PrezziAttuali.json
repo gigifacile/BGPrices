@@ -194,10 +194,6 @@
       "DungeonDice": {
         "price": 29.99,
         "url": "https://www.dungeondice.it/29996-port-royal-big-box.html"
-      },
-      "LaFeltrinelli": {
-        "price": 24.67,
-        "url": "https://www.lafeltrinelli.it/port-royal-big-box-gioco-giocattolo-ghenos-games/e/8033609532360"
       }
     }
   },
@@ -563,7 +559,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 41.9,
+        "price": 43.9,
         "url": "https://player1.it/prodotto/le-havre/"
       }
     }
@@ -635,7 +631,12 @@
   },
   {
     "name": "Starship Captains",
-    "prezzi": {}
+    "prezzi": {
+      "LaFeltrinelli": {
+        "price": 59.99,
+        "url": "https://www.lafeltrinelli.it/starship-captains-gioco-da-tavola-giocattolo-cranio-creations/e/8034055584170"
+      }
+    }
   },
   {
     "name": "Golem",
@@ -896,7 +897,12 @@
   },
   {
     "name": "Thunder Road - Vendetta",
-    "prezzi": {}
+    "prezzi": {
+      "LaFeltrinelli": {
+        "price": 71.72,
+        "url": "https://www.lafeltrinelli.it/thunder-road-vendetta-gioco-da-giocattolo-dv-giochi/e/8058697272240"
+      }
+    }
   },
   {
     "name": "Dune Imperium - Insurrezione",
