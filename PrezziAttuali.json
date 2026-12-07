@@ -89,7 +89,7 @@
         "url": "https://player1.it/prodotto/harmonies/"
       },
       "LaFeltrinelli": {
-        "price": 34.99,
+        "price": 33.24,
         "url": "https://www.lafeltrinelli.it/harmonies-base-gioco-da-tavolo-giocattolo-asmodee/e/3558380116677"
       },
       "DragonStore": {
@@ -343,10 +343,6 @@
         "price": 53.9,
         "url": "https://player1.it/prodotto/viticulture-essential-edition/"
       },
-      "LaFeltrinelli": {
-        "price": 61.66,
-        "url": "https://www.lafeltrinelli.it/viticolture-essential-edition-gioco-da-giocattolo-ghenos-games/e/8033609530724"
-      },
       "DragonStore": {
         "price": 51.99,
         "url": "https://www.dragonstore.it/gestionali-viticulture-essential-edition-italiano.1.1.385.gp.23907.uw"
@@ -415,7 +411,7 @@
         "url": "https://player1.it/prodotto/seasons/"
       },
       "LaFeltrinelli": {
-        "price": 47.49,
+        "price": 44.99,
         "url": "https://www.lafeltrinelli.it/seasons-base-ita-gioco-da-giocattolo-asmodee/e/3558380015345"
       },
       "DragonStore": {
@@ -474,7 +470,7 @@
         "url": "https://player1.it/prodotto/hegemony-versione-estesa/"
       },
       "LaFeltrinelli": {
-        "price": 119.9,
+        "price": 113.9,
         "url": "https://www.lafeltrinelli.it/hegemony-versione-estesa-gioco-da-giocattolo-ghenos-games/e/8033609532827"
       },
       "DragonStore": {
@@ -534,7 +530,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 41.9,
+        "price": 28.9,
         "url": "https://player1.it/prodotto/le-havre/"
       }
     }
@@ -589,6 +585,10 @@
       "DungeonDice": {
         "price": 39.99,
         "url": "https://www.dungeondice.it/25072-cascadia.html"
+      },
+      "Player1": {
+        "price": 32.9,
+        "url": "https://player1.it/prodotto/cascadia/"
       },
       "LaFeltrinelli": {
         "price": 52.81,
@@ -711,7 +711,7 @@
         "url": "https://www.dungeondice.it/32414-mlem-agenzia-spaziale.html"
       },
       "LaFeltrinelli": {
-        "price": 29.99,
+        "price": 28.49,
         "url": "https://www.lafeltrinelli.it/mlem-base-gioco-da-tavolo-giocattolo-asmodee/e/5902650618862"
       },
       "DragonStore": {
@@ -765,7 +765,12 @@
   },
   {
     "name": "Ciarlatani di Quedlinburgo",
-    "prezzi": {}
+    "prezzi": {
+      "DungeonDice": {
+        "price": 44.99,
+        "url": "https://www.dungeondice.it/20272-ciarlatani-di-quedlinburgo.html"
+      }
+    }
   },
   {
     "name": "L'Oracolo di Delphi",
@@ -863,6 +868,10 @@
       "DungeonDice": {
         "price": 59.99,
         "url": "https://www.dungeondice.it/20855-dune-imperium-insurrezione.html"
+      },
+      "Player1": {
+        "price": 49.9,
+        "url": "https://player1.it/prodotto/dune-imperium-insurrezione/"
       },
       "LaFeltrinelli": {
         "price": 56.99,
@@ -984,6 +993,14 @@
   {
     "name": "Ratti di Wistar",
     "prezzi": {
+      "DungeonDice": {
+        "price": 59.99,
+        "url": "https://www.dungeondice.it/31616-ratti-di-wistar.html"
+      },
+      "Player1": {
+        "price": 41.9,
+        "url": "https://player1.it/prodotto/ratti-di-wistar/"
+      },
       "LaFeltrinelli": {
         "price": 44.99,
         "url": "https://www.lafeltrinelli.it/ratti-di-wistar-gioco-da-giocattolo-cranio-creations/e/8034055585375"
