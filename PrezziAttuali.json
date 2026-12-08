@@ -343,6 +343,10 @@
         "price": 53.9,
         "url": "https://player1.it/prodotto/viticulture-essential-edition/"
       },
+      "LaFeltrinelli": {
+        "price": 61.66,
+        "url": "https://www.lafeltrinelli.it/viticolture-essential-edition-gioco-da-giocattolo-ghenos-games/e/8033609530724"
+      },
       "DragonStore": {
         "price": 51.99,
         "url": "https://www.dragonstore.it/gestionali-viticulture-essential-edition-italiano.1.1.385.gp.23907.uw"
@@ -530,7 +534,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 28.9,
+        "price": 37.9,
         "url": "https://player1.it/prodotto/le-havre/"
       }
     }
