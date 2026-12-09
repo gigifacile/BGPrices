@@ -124,7 +124,7 @@
         "url": "https://www.dungeondice.it/30452-aeon-s-end-seconda-edizione.html"
       },
       "Player1": {
-        "price": 41.9,
+        "price": 37.9,
         "url": "https://player1.it/prodotto/aeons-end-seconda-edizione/"
       },
       "LaFeltrinelli": {
@@ -174,10 +174,6 @@
   {
     "name": "Captain Flip",
     "prezzi": {
-      "DungeonDice": {
-        "price": 26.99,
-        "url": "https://www.dungeondice.it/32757-captain-flip.html"
-      },
       "LaFeltrinelli": {
         "price": 25.64,
         "url": "https://www.lafeltrinelli.it/captain-flip-base-gioco-da-giocattolo-asmodee/e/5430003838037"
@@ -342,6 +338,10 @@
       "Player1": {
         "price": 53.9,
         "url": "https://player1.it/prodotto/viticulture-essential-edition/"
+      },
+      "LaFeltrinelli": {
+        "price": 61.66,
+        "url": "https://www.lafeltrinelli.it/viticolture-essential-edition-gioco-da-giocattolo-ghenos-games/e/8033609530724"
       },
       "DragonStore": {
         "price": 51.99,
@@ -530,7 +530,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 37.9,
+        "price": 41.9,
         "url": "https://player1.it/prodotto/le-havre/"
       }
     }
@@ -564,10 +564,6 @@
   {
     "name": "Inis - Big Box",
     "prezzi": {
-      "DungeonDice": {
-        "price": 98.99,
-        "url": "https://www.dungeondice.it/25648-inis-big-box.html"
-      },
       "DragonStore": {
         "price": 59.99,
         "url": "https://www.dragonstore.it/fantasy-inis-big-box-italiano.1.1.116.gp.29761.uw"
@@ -582,7 +578,7 @@
         "url": "https://www.dungeondice.it/25072-cascadia.html"
       },
       "Player1": {
-        "price": 32.9,
+        "price": 27.9,
         "url": "https://player1.it/prodotto/cascadia/"
       },
       "LaFeltrinelli": {
@@ -601,7 +597,12 @@
   },
   {
     "name": "Starship Captains",
-    "prezzi": {}
+    "prezzi": {
+      "LaFeltrinelli": {
+        "price": 59.99,
+        "url": "https://www.lafeltrinelli.it/starship-captains-gioco-da-tavola-giocattolo-cranio-creations/e/8034055584170"
+      }
+    }
   },
   {
     "name": "Golem",
@@ -620,7 +621,7 @@
     "name": "Terra Nova",
     "prezzi": {
       "Player1": {
-        "price": 39.9,
+        "price": 32.9,
         "url": "https://player1.it/prodotto/terra-nova/"
       }
     }
@@ -651,8 +652,12 @@
         "url": "https://www.dungeondice.it/23086-calico.html"
       },
       "Player1": {
-        "price": 33.9,
+        "price": 28.9,
         "url": "https://player1.it/prodotto/calico/"
+      },
+      "LaFeltrinelli": {
+        "price": 52.81,
+        "url": "https://www.lafeltrinelli.it/calico-gioco-da-tavolo-giocattolo-dal-tenda/e/0806891590534"
       },
       "DragonStore": {
         "price": 31.99,
@@ -852,7 +857,7 @@
         "url": "https://www.dungeondice.it/20855-dune-imperium-insurrezione.html"
       },
       "Player1": {
-        "price": 49.9,
+        "price": 46.9,
         "url": "https://player1.it/prodotto/dune-imperium-insurrezione/"
       },
       "LaFeltrinelli": {
@@ -924,7 +929,7 @@
         "url": "https://www.dungeondice.it/21947-spirit-island.html"
       },
       "Player1": {
-        "price": 66.9,
+        "price": 59.9,
         "url": "https://player1.it/prodotto/spirit-island/"
       },
       "LaFeltrinelli": {
@@ -1014,8 +1019,12 @@
         "url": "https://www.dungeondice.it/23537-le-rovine-perdute-di-arnak.html"
       },
       "Player1": {
-        "price": 45.9,
+        "price": 39.9,
         "url": "https://player1.it/prodotto/le-rovine-perdute-di-arnak/"
+      },
+      "LaFeltrinelli": {
+        "price": 59.99,
+        "url": "https://www.lafeltrinelli.it/rovine-perdute-di-arnak-gioco-giocattolo-cranio-creations/e/8034055582664"
       },
       "DragonStore": {
         "price": 47.99,
