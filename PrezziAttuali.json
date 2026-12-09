@@ -343,10 +343,6 @@
         "price": 53.9,
         "url": "https://player1.it/prodotto/viticulture-essential-edition/"
       },
-      "LaFeltrinelli": {
-        "price": 61.66,
-        "url": "https://www.lafeltrinelli.it/viticolture-essential-edition-gioco-da-giocattolo-ghenos-games/e/8033609530724"
-      },
       "DragonStore": {
         "price": 51.99,
         "url": "https://www.dragonstore.it/gestionali-viticulture-essential-edition-italiano.1.1.385.gp.23907.uw"
@@ -563,12 +559,7 @@
   },
   {
     "name": "Federation",
-    "prezzi": {
-      "Player1": {
-        "price": 45.9,
-        "url": "https://player1.it/prodotto/federation/"
-      }
-    }
+    "prezzi": {}
   },
   {
     "name": "Inis - Big Box",
@@ -610,12 +601,7 @@
   },
   {
     "name": "Starship Captains",
-    "prezzi": {
-      "LaFeltrinelli": {
-        "price": 59.99,
-        "url": "https://www.lafeltrinelli.it/starship-captains-gioco-da-tavola-giocattolo-cranio-creations/e/8034055584170"
-      }
-    }
+    "prezzi": {}
   },
   {
     "name": "Golem",
@@ -668,10 +654,6 @@
         "price": 33.9,
         "url": "https://player1.it/prodotto/calico/"
       },
-      "LaFeltrinelli": {
-        "price": 52.81,
-        "url": "https://www.lafeltrinelli.it/calico-gioco-da-tavolo-giocattolo-dal-tenda/e/0806891590534"
-      },
       "DragonStore": {
         "price": 31.99,
         "url": "https://www.dragonstore.it/classici-famiglia-calico-italiano.1.1.115.gp.28264.uw"
@@ -717,10 +699,6 @@
       "LaFeltrinelli": {
         "price": 28.49,
         "url": "https://www.lafeltrinelli.it/mlem-base-gioco-da-tavolo-giocattolo-asmodee/e/5902650618862"
-      },
-      "DragonStore": {
-        "price": 23.99,
-        "url": "https://www.dragonstore.it/classici-famiglia-mlem-agenzia-spaziale.1.1.115.gp.32734.uw"
       }
     }
   },
@@ -801,7 +779,7 @@
     "name": "Cryptid",
     "prezzi": {
       "DungeonDice": {
-        "price": 34.99,
+        "price": 27.99,
         "url": "https://www.dungeondice.it/13172-cryptid.html"
       }
     }
