@@ -81,7 +81,7 @@
     "name": "Harmonies",
     "prezzi": {
       "DungeonDice": {
-        "price": 34.99,
+        "price": 24.49,
         "url": "https://www.dungeondice.it/27178-harmonies.html"
       },
       "Player1": {
@@ -191,7 +191,7 @@
     "name": "Heat",
     "prezzi": {
       "DungeonDice": {
-        "price": 64.99,
+        "price": 45.49,
         "url": "https://www.dungeondice.it/29880-heat.html"
       },
       "Player1": {
@@ -368,7 +368,7 @@
     "name": "Azul",
     "prezzi": {
       "DungeonDice": {
-        "price": 44.99,
+        "price": 31.49,
         "url": "https://www.dungeondice.it/10719-azul.html"
       },
       "Player1": {
@@ -441,6 +441,10 @@
       "Player1": {
         "price": 37.9,
         "url": "https://player1.it/prodotto/kutna-hora-la-citta-dellargento/"
+      },
+      "LaFeltrinelli": {
+        "price": 59.99,
+        "url": "https://www.lafeltrinelli.it/kutna-hora-citta-d-argento-giocattolo-cranio-creations/e/8034055585450"
       }
     }
   },
@@ -512,7 +516,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 27.9,
+        "price": 41.9,
         "url": "https://player1.it/prodotto/le-havre/"
       }
     }
@@ -556,7 +560,7 @@
     "name": "Cascadia",
     "prezzi": {
       "DungeonDice": {
-        "price": 39.99,
+        "price": 27.99,
         "url": "https://www.dungeondice.it/25072-cascadia.html"
       },
       "Player1": {
@@ -630,7 +634,7 @@
     "name": "Calico",
     "prezzi": {
       "DungeonDice": {
-        "price": 39.99,
+        "price": 27.99,
         "url": "https://www.dungeondice.it/23086-calico.html"
       },
       "Player1": {
@@ -680,7 +684,7 @@
     "name": "MLEM - Agenzia Spaziale",
     "prezzi": {
       "DungeonDice": {
-        "price": 29.99,
+        "price": 20.99,
         "url": "https://www.dungeondice.it/32414-mlem-agenzia-spaziale.html"
       },
       "LaFeltrinelli": {
@@ -710,7 +714,7 @@
     "name": "Faraway - Cover Arancione",
     "prezzi": {
       "DungeonDice": {
-        "price": 24.99,
+        "price": 17.49,
         "url": "https://www.dungeondice.it/32383-faraway-cover-arancione.html"
       }
     }
@@ -770,7 +774,7 @@
     "name": "Cryptid",
     "prezzi": {
       "DungeonDice": {
-        "price": 27.99,
+        "price": 34.99,
         "url": "https://www.dungeondice.it/13172-cryptid.html"
       }
     }
