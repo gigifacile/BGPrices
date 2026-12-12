@@ -164,6 +164,10 @@
   {
     "name": "Captain Flip",
     "prezzi": {
+      "DungeonDice": {
+        "price": 26.99,
+        "url": "https://www.dungeondice.it/32757-captain-flip.html"
+      },
       "LaFeltrinelli": {
         "price": 25.64,
         "url": "https://www.lafeltrinelli.it/captain-flip-base-gioco-da-giocattolo-asmodee/e/5430003838037"
@@ -283,7 +287,7 @@
     "name": "Nidavellir",
     "prezzi": {
       "DungeonDice": {
-        "price": 37.99,
+        "price": 26.59,
         "url": "https://www.dungeondice.it/23035-nidavellir.html"
       },
       "DragonStore": {
@@ -616,7 +620,7 @@
     "name": "Res Arcana",
     "prezzi": {
       "DungeonDice": {
-        "price": 39.99,
+        "price": 27.99,
         "url": "https://www.dungeondice.it/23263-res-arcana.html"
       }
     }
@@ -655,7 +659,7 @@
     "name": "The White Castle",
     "prezzi": {
       "DungeonDice": {
-        "price": 31.99,
+        "price": 22.39,
         "url": "https://www.dungeondice.it/31788-the-white-castle.html"
       },
       "Player1": {
@@ -684,7 +688,7 @@
     "name": "MLEM - Agenzia Spaziale",
     "prezzi": {
       "DungeonDice": {
-        "price": 20.99,
+        "price": 17.99,
         "url": "https://www.dungeondice.it/32414-mlem-agenzia-spaziale.html"
       },
       "LaFeltrinelli": {
@@ -854,6 +858,10 @@
   {
     "name": "Dune Imperium",
     "prezzi": {
+      "DungeonDice": {
+        "price": 49.99,
+        "url": "https://www.dungeondice.it/23931-dune-imperium.html"
+      },
       "Player1": {
         "price": 38.9,
         "url": "https://player1.it/prodotto/dune-imperium/"
@@ -962,7 +970,7 @@
     "name": "Ratti di Wistar",
     "prezzi": {
       "DungeonDice": {
-        "price": 59.99,
+        "price": 29.99,
         "url": "https://www.dungeondice.it/31616-ratti-di-wistar.html"
       },
       "Player1": {
