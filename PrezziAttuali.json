@@ -3,7 +3,7 @@
     "name": "Cartographers",
     "prezzi": {
       "DungeonDice": {
-        "price": 22.99,
+        "price": 9.2,
         "url": "https://www.dungeondice.it/19692-cartographers.html"
       },
       "DragonStore": {
@@ -140,7 +140,7 @@
     "name": "It's a Wonderful World",
     "prezzi": {
       "DungeonDice": {
-        "price": 44.99,
+        "price": 26.99,
         "url": "https://www.dungeondice.it/21724-it-s-a-wonderful-world.html"
       },
       "DragonStore": {
@@ -169,7 +169,7 @@
         "url": "https://www.dungeondice.it/32757-captain-flip.html"
       },
       "LaFeltrinelli": {
-        "price": 25.64,
+        "price": 26.99,
         "url": "https://www.lafeltrinelli.it/captain-flip-base-gioco-da-giocattolo-asmodee/e/5430003838037"
       },
       "DragonStore": {
@@ -182,7 +182,7 @@
     "name": "Port Royal Big Box",
     "prezzi": {
       "DungeonDice": {
-        "price": 29.99,
+        "price": 20.99,
         "url": "https://www.dungeondice.it/29996-port-royal-big-box.html"
       },
       "LaFeltrinelli": {
@@ -393,7 +393,7 @@
     "name": "Seasons",
     "prezzi": {
       "DungeonDice": {
-        "price": 49.99,
+        "price": 29.99,
         "url": "https://www.dungeondice.it/6052-seasons.html"
       },
       "Player1": {
@@ -520,7 +520,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 41.9,
+        "price": 43.9,
         "url": "https://player1.it/prodotto/le-havre/"
       }
     }
@@ -529,7 +529,7 @@
     "name": "Dune",
     "prezzi": {
       "LaFeltrinelli": {
-        "price": 57.0,
+        "price": 60.0,
         "url": "https://www.lafeltrinelli.it/dune-base-ita-gioco-da-giocattolo-gf9/e/9781945625732"
       }
     }
@@ -690,10 +690,6 @@
       "DungeonDice": {
         "price": 17.99,
         "url": "https://www.dungeondice.it/32414-mlem-agenzia-spaziale.html"
-      },
-      "LaFeltrinelli": {
-        "price": 28.49,
-        "url": "https://www.lafeltrinelli.it/mlem-base-gioco-da-tavolo-giocattolo-asmodee/e/5902650618862"
       }
     }
   },
@@ -731,7 +727,7 @@
     "name": "The Crew",
     "prezzi": {
       "DungeonDice": {
-        "price": 16.99,
+        "price": 13.59,
         "url": "https://www.dungeondice.it/22687-the-crew.html"
       },
       "LaFeltrinelli": {
@@ -976,10 +972,6 @@
       "Player1": {
         "price": 41.9,
         "url": "https://player1.it/prodotto/ratti-di-wistar/"
-      },
-      "LaFeltrinelli": {
-        "price": 44.99,
-        "url": "https://www.lafeltrinelli.it/ratti-di-wistar-gioco-da-giocattolo-cranio-creations/e/8034055585375"
       }
     }
   },
@@ -1031,10 +1023,6 @@
       "LaFeltrinelli": {
         "price": 54.89,
         "url": "https://www.lafeltrinelli.it/el-grande-gioco-da-tavolo-giocattolo-giochi-uniti/e/8059386295328"
-      },
-      "DragonStore": {
-        "price": 39.99,
-        "url": "https://www.dragonstore.it/classici-famiglia-el-grande-nuova-edizione-italiana-2-mini-espansioni.1.1.115.gp.32239.uw"
       }
     }
   },
