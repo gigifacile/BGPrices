@@ -81,7 +81,7 @@
     "name": "Harmonies",
     "prezzi": {
       "DungeonDice": {
-        "price": 24.49,
+        "price": 34.99,
         "url": "https://www.dungeondice.it/27178-harmonies.html"
       },
       "Player1": {
@@ -181,10 +181,6 @@
   {
     "name": "Port Royal Big Box",
     "prezzi": {
-      "DungeonDice": {
-        "price": 20.99,
-        "url": "https://www.dungeondice.it/29996-port-royal-big-box.html"
-      },
       "LaFeltrinelli": {
         "price": 24.67,
         "url": "https://www.lafeltrinelli.it/port-royal-big-box-gioco-giocattolo-ghenos-games/e/8033609532360"
@@ -195,7 +191,7 @@
     "name": "Heat",
     "prezzi": {
       "DungeonDice": {
-        "price": 45.49,
+        "price": 64.99,
         "url": "https://www.dungeondice.it/29880-heat.html"
       },
       "Player1": {
@@ -372,7 +368,7 @@
     "name": "Azul",
     "prezzi": {
       "DungeonDice": {
-        "price": 31.49,
+        "price": 44.99,
         "url": "https://www.dungeondice.it/10719-azul.html"
       },
       "Player1": {
@@ -564,7 +560,7 @@
     "name": "Cascadia",
     "prezzi": {
       "DungeonDice": {
-        "price": 27.99,
+        "price": 39.99,
         "url": "https://www.dungeondice.it/25072-cascadia.html"
       },
       "Player1": {
@@ -638,7 +634,7 @@
     "name": "Calico",
     "prezzi": {
       "DungeonDice": {
-        "price": 27.99,
+        "price": 39.99,
         "url": "https://www.dungeondice.it/23086-calico.html"
       },
       "Player1": {
@@ -688,8 +684,12 @@
     "name": "MLEM - Agenzia Spaziale",
     "prezzi": {
       "DungeonDice": {
-        "price": 17.99,
+        "price": 29.99,
         "url": "https://www.dungeondice.it/32414-mlem-agenzia-spaziale.html"
+      },
+      "LaFeltrinelli": {
+        "price": 28.49,
+        "url": "https://www.lafeltrinelli.it/mlem-base-gioco-da-tavolo-giocattolo-asmodee/e/5902650618862"
       }
     }
   },
@@ -714,7 +714,7 @@
     "name": "Faraway - Cover Arancione",
     "prezzi": {
       "DungeonDice": {
-        "price": 17.49,
+        "price": 24.99,
         "url": "https://www.dungeondice.it/32383-faraway-cover-arancione.html"
       }
     }
@@ -756,10 +756,6 @@
   {
     "name": "Splendor",
     "prezzi": {
-      "LaFeltrinelli": {
-        "price": 35.0,
-        "url": "https://www.lafeltrinelli.it/splendor-base-ita-gioco-da-giocattolo-asmodee/e/3558380028383"
-      },
       "DragonStore": {
         "price": 27.99,
         "url": "https://www.dragonstore.it/classici-famiglia-splendor-seconda-edizione-italiana.1.1.115.gp.18233.uw"
