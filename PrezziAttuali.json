@@ -486,7 +486,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 41.9,
+        "price": 43.9,
         "url": "https://player1.it/prodotto/le-havre/"
       }
     }
@@ -908,12 +908,7 @@
   },
   {
     "name": "Root",
-    "prezzi": {
-      "DungeonDice": {
-        "price": 64.99,
-        "url": "https://www.dungeondice.it/18526-root.html"
-      }
-    }
+    "prezzi": {}
   },
   {
     "name": "Looot: Il Bottino dei Vichinghi",
