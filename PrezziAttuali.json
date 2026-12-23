@@ -32,10 +32,6 @@
         "price": 74.9,
         "url": "https://player1.it/prodotto/everdell-farshore/"
       },
-      "LaFeltrinelli": {
-        "price": 99.99,
-        "url": "https://www.lafeltrinelli.it/everdell-farshore-gioco-da-tavolo-giocattolo-asmodee/e/3558380111610"
-      },
       "DragonStore": {
         "price": 79.99,
         "url": "https://www.dragonstore.it/classici-famiglia-everdell-farshore-italiano.1.1.115.gp.33725.uw"
@@ -434,6 +430,10 @@
         "price": 59.99,
         "url": "https://www.dungeondice.it/32199-kutna-hora-la-citta-dell-argento.html"
       },
+      "Player1": {
+        "price": 37.9,
+        "url": "https://player1.it/prodotto/kutna-hora-la-citta-dellargento/"
+      },
       "LaFeltrinelli": {
         "price": 59.99,
         "url": "https://www.lafeltrinelli.it/kutna-hora-citta-d-argento-giocattolo-cranio-creations/e/8034055585450"
@@ -499,7 +499,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 29.9,
+        "price": 43.9,
         "url": "https://player1.it/prodotto/le-havre/"
       },
       "LaFeltrinelli": {
@@ -537,10 +537,6 @@
   {
     "name": "Inis - Big Box",
     "prezzi": {
-      "DungeonDice": {
-        "price": 69.29,
-        "url": "https://www.dungeondice.it/25648-inis-big-box.html"
-      },
       "DragonStore": {
         "price": 59.99,
         "url": "https://www.dragonstore.it/fantasy-inis-big-box-italiano.1.1.116.gp.29761.uw"
