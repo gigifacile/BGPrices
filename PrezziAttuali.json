@@ -25,12 +25,16 @@
     "name": "Everdell Farshore",
     "prezzi": {
       "DungeonDice": {
-        "price": 99.99,
+        "price": 40.0,
         "url": "https://www.dungeondice.it/24508-everdell-farshore.html"
       },
       "Player1": {
         "price": 74.9,
         "url": "https://player1.it/prodotto/everdell-farshore/"
+      },
+      "LaFeltrinelli": {
+        "price": 99.99,
+        "url": "https://www.lafeltrinelli.it/everdell-farshore-gioco-da-tavolo-giocattolo-asmodee/e/3558380111610"
       },
       "DragonStore": {
         "price": 79.99,
@@ -107,7 +111,7 @@
     "name": "Aeon's End - Seconda Edizione",
     "prezzi": {
       "DungeonDice": {
-        "price": 49.99,
+        "price": 34.99,
         "url": "https://www.dungeondice.it/30452-aeon-s-end-seconda-edizione.html"
       },
       "Player1": {
@@ -132,7 +136,7 @@
     "name": "It's a Wonderful World",
     "prezzi": {
       "DungeonDice": {
-        "price": 44.99,
+        "price": 26.99,
         "url": "https://www.dungeondice.it/21724-it-s-a-wonderful-world.html"
       },
       "DragonStore": {
@@ -157,7 +161,7 @@
     "name": "Captain Flip",
     "prezzi": {
       "DungeonDice": {
-        "price": 26.99,
+        "price": 18.89,
         "url": "https://www.dungeondice.it/32757-captain-flip.html"
       },
       "LaFeltrinelli": {
@@ -204,7 +208,7 @@
     "name": "Forest Shuffle",
     "prezzi": {
       "DungeonDice": {
-        "price": 29.99,
+        "price": 20.99,
         "url": "https://www.dungeondice.it/31284-forest-shuffle.html"
       },
       "Player1": {
@@ -229,7 +233,7 @@
     "name": "Agricola",
     "prezzi": {
       "DungeonDice": {
-        "price": 59.99,
+        "price": 35.99,
         "url": "https://www.dungeondice.it/21782-agricola.html"
       },
       "Player1": {
@@ -250,7 +254,7 @@
     "name": "Terra Mystica - L'Era delle Scoperte",
     "prezzi": {
       "DungeonDice": {
-        "price": 79.99,
+        "price": 47.99,
         "url": "https://www.dungeondice.it/31170-terra-mystica-l-era-delle-scoperte.html"
       },
       "Player1": {
@@ -275,7 +279,7 @@
     "name": "Nidavellir",
     "prezzi": {
       "DungeonDice": {
-        "price": 37.99,
+        "price": 22.79,
         "url": "https://www.dungeondice.it/23035-nidavellir.html"
       },
       "DragonStore": {
@@ -381,7 +385,7 @@
     "name": "Seasons",
     "prezzi": {
       "DungeonDice": {
-        "price": 49.99,
+        "price": 29.99,
         "url": "https://www.dungeondice.it/6052-seasons.html"
       },
       "Player1": {
@@ -427,7 +431,7 @@
     "name": "Kutná Hora - La Città dell'Argento",
     "prezzi": {
       "DungeonDice": {
-        "price": 59.99,
+        "price": 24.0,
         "url": "https://www.dungeondice.it/32199-kutna-hora-la-citta-dell-argento.html"
       },
       "Player1": {
@@ -581,7 +585,7 @@
     "name": "Golem",
     "prezzi": {
       "DungeonDice": {
-        "price": 49.99,
+        "price": 20.0,
         "url": "https://www.dungeondice.it/25620-golem.html"
       },
       "LaFeltrinelli": {
@@ -603,7 +607,7 @@
     "name": "Res Arcana",
     "prezzi": {
       "DungeonDice": {
-        "price": 39.99,
+        "price": 23.99,
         "url": "https://www.dungeondice.it/23263-res-arcana.html"
       }
     }
@@ -667,7 +671,7 @@
     "name": "MLEM - Agenzia Spaziale",
     "prezzi": {
       "DungeonDice": {
-        "price": 29.99,
+        "price": 17.99,
         "url": "https://www.dungeondice.it/32414-mlem-agenzia-spaziale.html"
       },
       "LaFeltrinelli": {
@@ -714,7 +718,7 @@
     "name": "The Crew",
     "prezzi": {
       "DungeonDice": {
-        "price": 16.99,
+        "price": 10.19,
         "url": "https://www.dungeondice.it/22687-the-crew.html"
       },
       "LaFeltrinelli": {
@@ -902,7 +906,7 @@
     "name": "Spirit Island",
     "prezzi": {
       "DungeonDice": {
-        "price": 79.99,
+        "price": 55.99,
         "url": "https://www.dungeondice.it/21947-spirit-island.html"
       },
       "Player1": {
@@ -939,10 +943,6 @@
   {
     "name": "Looot: Il Bottino dei Vichinghi",
     "prezzi": {
-      "DungeonDice": {
-        "price": 29.99,
-        "url": "https://www.dungeondice.it/19929-looot-il-bottino-dei-vichinghi.html"
-      },
       "LaFeltrinelli": {
         "price": 24.67,
         "url": "https://www.lafeltrinelli.it/looot-gioco-da-tavolo-edizione-giocattolo-ghenos-games/e/8033609532995"
@@ -953,7 +953,7 @@
     "name": "Ratti di Wistar",
     "prezzi": {
       "DungeonDice": {
-        "price": 59.99,
+        "price": 29.99,
         "url": "https://www.dungeondice.it/31616-ratti-di-wistar.html"
       },
       "Player1": {
@@ -970,7 +970,7 @@
     "name": "Crack List",
     "prezzi": {
       "DungeonDice": {
-        "price": 22.99,
+        "price": 16.09,
         "url": "https://www.dungeondice.it/32612-crack-list.html"
       }
     }
@@ -1000,7 +1000,7 @@
     "name": "El Grande",
     "prezzi": {
       "DungeonDice": {
-        "price": 49.99,
+        "price": 29.99,
         "url": "https://www.dungeondice.it/31024-el-grande.html"
       },
       "LaFeltrinelli": {
