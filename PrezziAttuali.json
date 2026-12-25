@@ -508,7 +508,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 29.9,
+        "price": 38.9,
         "url": "https://player1.it/prodotto/le-havre/"
       },
       "LaFeltrinelli": {
@@ -923,10 +923,6 @@
   {
     "name": "Scythe",
     "prezzi": {
-      "Player1": {
-        "price": 75.9,
-        "url": "https://player1.it/prodotto/scythe/"
-      },
       "DragonStore": {
         "price": 71.99,
         "url": "https://www.dragonstore.it/gestionali-scythe-italiano.1.1.385.gp.22009.uw"
