@@ -278,10 +278,6 @@
   {
     "name": "Nidavellir",
     "prezzi": {
-      "DungeonDice": {
-        "price": 22.79,
-        "url": "https://www.dungeondice.it/23035-nidavellir.html"
-      },
       "DragonStore": {
         "price": 24.99,
         "url": "https://www.dragonstore.it/fantasy-nidavellir-italiano.1.1.116.gp.27990.uw"
@@ -504,7 +500,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 38.9,
+        "price": 60.9,
         "url": "https://player1.it/prodotto/le-havre/"
       },
       "LaFeltrinelli": {
@@ -834,7 +830,7 @@
         "url": "https://www.dungeondice.it/37657-thunder-road-vendetta.html"
       },
       "LaFeltrinelli": {
-        "price": 71.91,
+        "price": 71.72,
         "url": "https://www.lafeltrinelli.it/thunder-road-vendetta-gioco-da-giocattolo-dv-giochi/e/8058697272240"
       }
     }
