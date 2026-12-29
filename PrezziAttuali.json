@@ -306,10 +306,6 @@
         "price": 64.99,
         "url": "https://www.dungeondice.it/8432-viticulture-essential-edition.html"
       },
-      "Player1": {
-        "price": 53.9,
-        "url": "https://player1.it/prodotto/viticulture-essential-edition/"
-      },
       "LaFeltrinelli": {
         "price": 61.66,
         "url": "https://www.lafeltrinelli.it/viticolture-essential-edition-gioco-da-giocattolo-ghenos-games/e/8033609530724"
@@ -361,7 +357,7 @@
         "url": "https://player1.it/prodotto/azul/"
       },
       "LaFeltrinelli": {
-        "price": 42.74,
+        "price": 44.99,
         "url": "https://www.lafeltrinelli.it/azul-base-gioco-da-tavolo-giocattolo-asmodee/e/3558380115960"
       },
       "DragonStore": {
@@ -436,6 +432,10 @@
   {
     "name": "Hegemony - Versione Estesa",
     "prezzi": {
+      "DungeonDice": {
+        "price": 119.99,
+        "url": "https://www.dungeondice.it/33072-hegemony-versione-estesa.html"
+      },
       "Player1": {
         "price": 93.9,
         "url": "https://player1.it/prodotto/hegemony-versione-estesa/"
@@ -458,6 +458,10 @@
   {
     "name": "Apiary",
     "prezzi": {
+      "DungeonDice": {
+        "price": 79.99,
+        "url": "https://www.dungeondice.it/32351-apiary.html"
+      },
       "Player1": {
         "price": 54.9,
         "url": "https://player1.it/prodotto/apiary/"
@@ -493,7 +497,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 29.9,
+        "price": 60.9,
         "url": "https://player1.it/prodotto/le-havre/"
       },
       "LaFeltrinelli": {
@@ -783,6 +787,10 @@
   {
     "name": "Dorfromantik – Sakura",
     "prezzi": {
+      "DungeonDice": {
+        "price": 54.99,
+        "url": "https://www.dungeondice.it/36987-dorfromantik-sakura.html"
+      },
       "DragonStore": {
         "price": 43.99,
         "url": "https://www.dragonstore.it/gestionali-dorfromantik-sakura-edizione-italiana.1.1.385.gp.34169.uw"
@@ -809,10 +817,6 @@
   {
     "name": "Flip 7",
     "prezzi": {
-      "DungeonDice": {
-        "price": 16.99,
-        "url": "https://www.dungeondice.it/37331-flip-7.html"
-      },
       "DragonStore": {
         "price": 13.6,
         "url": "https://www.dragonstore.it/classici-famiglia-flip-7-edizione-italiana.1.1.115.gp.34395.uw"
@@ -904,6 +908,10 @@
   {
     "name": "Scythe",
     "prezzi": {
+      "DungeonDice": {
+        "price": 89.99,
+        "url": "https://www.dungeondice.it/6038-scythe.html"
+      },
       "Player1": {
         "price": 75.9,
         "url": "https://player1.it/prodotto/scythe/"
