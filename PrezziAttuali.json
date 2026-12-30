@@ -501,7 +501,7 @@
     "name": "Le Havre",
     "prezzi": {
       "Player1": {
-        "price": 60.9,
+        "price": 43.9,
         "url": "https://player1.it/prodotto/le-havre/"
       },
       "LaFeltrinelli": {
@@ -723,10 +723,6 @@
   {
     "name": "The Crew",
     "prezzi": {
-      "DungeonDice": {
-        "price": 10.19,
-        "url": "https://www.dungeondice.it/22687-the-crew.html"
-      },
       "LaFeltrinelli": {
         "price": 16.9,
         "url": "https://www.lafeltrinelli.it/crew-gioco-da-tavolo-giocattolo-giochi-uniti/e/8058773206770"
